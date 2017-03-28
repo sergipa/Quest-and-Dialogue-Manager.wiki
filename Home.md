@@ -4,9 +4,13 @@ There are many games that feature some kind of quest system. Quests can help pla
 ## Examples
 _World of Warcraft(Blizzard)_
 
+![](https://github.com/sergipa/Quest-and-Dialogue-Manager/blob/master/docs/World%20of%20Warcraft.png?raw=true)
+
 In World of Warcraft, players can have up to 25 active quests at the same time. In the game, the way to start a quest is through the interaction with either NPC’s(Non player characters), interactive items scattered through the world, using an item in our inventory, and many more. Some of the quests, have prerequisites, that means that the player may need to have other quests completed to accept it, or be above certain level.  Once we have accepted a quest, it will appear in our quest log, where we can manage the quest. In the quest log we can see the name of the quest and its description, we can also see the reward that the player will receive once the quest is completed. We can also select which quests we want to track, show the location of the quest in the map, or abandon the quest. This system shows the players everything they need to know about completing each quest. The quest objectives vary from killing certain objectives, to talking to people, collecting objects, etc… 
 
 _Dark Souls III (FromSoftware)_
+
+![](https://github.com/sergipa/Quest-and-Dialogue-Manager/blob/master/docs/Dark%20Souls.jpg?raw=true)
 
 In Dark Souls III, the player doesn’t have a limit of active quests, quest are usually started by talking to certain NPC’s, picking up certain items, and interacting with some objects. Some quests have prerequisites to start them, usually the prerequisites consist of completing other quests, or NOT completing them. Once a quest has started, the player will NOT receive any notice. All the quests in the game are managed in the background, that means that the player cannot check in a menu if he/she is doing the right thing. The quest objectives vary a lot, some of them consist of defeating certain enemies, others just talking to another NPC. This quest system doesn’t give the players any kind of information through menus of how are they doing, but the system is still there, even though the players never see it.
 
@@ -47,6 +51,8 @@ Many games feature dialogue. Having dialogue is very useful give information to 
 ## Example
 
 _Pillars of Eternity(Obsidian Entertainment)_
+
+![](https://github.com/sergipa/Quest-and-Dialogue-Manager/blob/master/docs/Pillars%20of%20Eternity.jpg?raw=true)
 
 In Pillars of Eternity, like in many games of the same genre, the players can interact with NPC’s through dialogue, in this game, players have different options when a conversation starts. Some of the options will allow the players to activate some quests, or to get more information about a certain subject. There is always an option to go back to the last dialogue, and to exit the conversation. Kind of like we saw on Quest Systems, dialogues can also have prerequisites to be used, so if our character has a certain level of intellect, we will be able to access more dialogue options than usual, or if we have certain items we might be able to skip some lines.
 
