@@ -76,3 +76,9 @@ The basic features should be:
   * Each dialogue option should be differentiated from the rest, and should have an attribute that lets us know what will happen when the player selects that option. Usually one of the options is used to go back in the conversation, so we should be able to set that in the XML.
   * If there is any kind of prerequisite we should be able to set the type and the value in the XML.
 
+
+
+
+
+## Handout and Solution(only quest manager)
+[Handout and Solution](https://github.com/sergipa/Quest-and-Dialogue-Manager)
